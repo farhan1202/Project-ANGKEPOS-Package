@@ -1,0 +1,9 @@
+name: auto_updater_workspace
+homepage: https://github.com/leanflutter/auto_updater
+publish_to: none
+
+environment:
+  sdk: ">=2.16.1 <4.0.0"
+
+dev_dependencies:
+  melos: ^2.5.0
